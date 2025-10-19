@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Pagina com estrategias para organizar a rotina e plano de compras.">
+<title>Estrategia de organização da rotina</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header>
+<h1>Estrategia de organização da rotina dia-a-dia</h1>
+</header>
+
+<nav>
+<ul>
+<li><a href="#metodo-15min">Metodo 15min</a></li>
+<li><a href="#metodo-semanal">Metodo Semanal</a></li>
+<li><a href="#plano-de-compras">Plano de Compras</a></li>
+</ul>
+</nav>
+
+<main>
+
+<section id="metodo-15min">
+<article>
+<h2 class="metodos">Metodo de 15min</h2>
+<h3>Gastar maximo <span style="font-weight: bold; color: blue;"> 15min </span> por dia:</h3>
+
+<div id="lista-15-minutos">
+<p>Lista de tarefas:</p>
+
+<ul class="task-list">
+<li>Colocar roupa no lugar</li>
+<li>Tirar poeira</li>
+<li>Dar comida para passarinho</li>
+<li>Ligar maquina de lavar</li>
+<li>Pendurar roupa</li>
+</ul>
+</div>
+</article>
+</section>
+
+<section>
+<article>
+<h2 class="metodos">Metodo Semanal</h2>
+<h3>Fazer <span style="font-weight: bold; color: blue;">só uma tarefa</span> todo dia da semana:</h3>
+
+<ul class="task-list">
+<li>Colocar roupa no lugar - segunda</li>
+<li>Tirar poeira - terça</li>
+<li>Dar comida para passarinho - quarta</li>
+<li>Ligar maquina de lavar - quinta</li>
+<li>Pendurar roupa - sexta</li>
+</ul>
+</article>
+</section>
+
+<aside>
+<h4>Materiais deste manual encontrados no nosso site
+<a href="http://ideias-para-casa.com.br" target="_blank" title="Para achar mais ideias clique aqui">Site das ideias maravilhosas</a>
+</h4>
+
+<img src="imagens/cazinha.png" alt="Aqui deveria aparecer uma imagem da casa bem organizada" title="Imagem com uma ideia para sua casa">
+
+<h5>Imagem do site das ideias maravilhosas</h5>
+</aside>
+
+<section id="plano-de-compras">
+<h3>Plano de Compras</h3>
+
+<ol id="lista-dos-passos">
+<li>entrar no supermercado</li>
+<li>escolher os produtos</li>
+<li>colocar os produtos ao carrinho
+<ul>
+<li>banana</li>
+<li>maçã</li>
+<li>pepino</li>
+</ul>
+</li>
+<li>ir para caixa</li>
+<li>realizar pagamento</li>
+</ol>
+
+<table id="tabela-compras">
+<tr>
+<th>Nome do produto</th>
+<th>Preço</th>
+<th>Quantidade</th>
+</tr>
+<tr>
+<td>Banana</td>
+<td>5,99</td>
+<td>1,5kg</td>
+</tr>
+<tr>
+<td>Maçã</td>
+<td>3,99</td>
+<td>2kg</td>
+</tr>
+<tr>
+<td>Pepino</td>
+<td>6,99</td>
+<td>0,5kg</td>
+</tr>
+</table>
+</section>
+
+<section>
+<h3>Formularios</h3>
+<form>
+<h4>Formulario 1:</h4>
+<label for="nome">Digita o seu nome:</label>
+<input type="text" id="nome" name="nome"><br><br>
+
+<label for="mercado">Nome do mercado:</label><br>
+<textarea id="mercado" name="mercado"></textarea><br><br>
+
+<label for="compras">Escolhe o que vai comprar no primeiro:</label>
+<select id="compras" name="compras">
+<option>Banana</option>
+<option>Maçã</option>
+<option>Pepino</option>
+</select><br><br>
+
+<button type="submit">Salvar</button>
+</form>
+
+<form>
+<h4>Formulario 2:</h4>
+<label for="usuario">Nome do usuario:</label>
+<input type="text" id="usuario" name="usuario"><br><br>
+
+<label for="senha">Senha:</label>
+<input type="password" id="senha" name="senha"><br><br>
+
+<label for="email">Email:</label>
+<input type="email" id="email" name="email"><br><br>
+
+<label for="data">Data do calendário:</label>
+<input type="date" id="data" name="data"><br><br>
+
+<label for="arquivo">Selecione o arquivo:</label>
+<input type="file" id="arquivo" name="arquivo"><br><br>
+
+<p>Selecione a cor:</p>
+<input type="radio" id="vermelho" name="cor" value="vermelho">
+<label for="vermelho">Vermelho</label>
+<input type="radio" id="azul" name="cor" value="azul">
+<label for="azul">Azul</label><br><br>
+
+<label for="novidades">Receba novidades e dicas como organizar sua casa:</label>
+<input type="checkbox" id="novidades" name="novidades"><br><br>
+
+<button type="submit">Salvar</button>
+</form>
+</section>
+
+</main>
+
+<footer>
+<p>Ideias para Casa</p>
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>
